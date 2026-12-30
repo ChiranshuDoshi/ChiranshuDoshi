@@ -18,13 +18,10 @@ Hi! I'm a software engineer interested in cloud infrastructure and backend work.
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/ChiranshuDoshi/LeadFlow"><img src="assets/leadflow.png" alt="LeadFlow"></a>
+</td>
+<td width="50%" valign="middle">
 <h3><a href="https://github.com/ChiranshuDoshi/LeadFlow">LeadFlow</a></h3>
 <p>A sales lead from form to CRM: enrich, score, route, notify. Outside services are mocked and the data is synthetic.<br><sub>n8n · Python · PostgreSQL</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/ChiranshuDoshi/ClaudeHunter"><img src="assets/claudehunter.png" alt="ClaudeHunter"></a>
-<h3><a href="https://github.com/ChiranshuDoshi/ClaudeHunter">ClaudeHunter</a></h3>
-<p>My fix for job-application tab overload. It does the finding and tailoring; the submit button stays mine.<br><sub>Python · LaTeX</sub></p>
 </td>
 </tr>
 </table>
